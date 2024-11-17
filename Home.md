@@ -26,31 +26,6 @@ If you're logged in:
 4. Share one of the URLs
 
 
-## Screenshots
-
-### Desktop screenshots
-
-![image](https://github.com/user-attachments/assets/669cc707-4ed4-4ca8-b380-3a6dfd3f9e70)
-
-<img width="1516" alt="image" src="https://github.com/user-attachments/assets/ac83e431-7f9a-4331-93fd-e0120a8d7b0c">
-
-![image](https://github.com/user-attachments/assets/7e18e473-5aba-4a81-aa31-97831fcc7a17)
-
-
-### Mobile screenshots
-
-<p align="center">
-<table width="100%">
-<tr>
-<td><img src="https://github.com/user-attachments/assets/4a1ec646-288e-45d5-8fb5-b07678cbb39a" style="margin: 0 auto;" width="400" /></td>
-<td><img src="https://github.com/user-attachments/assets/6692191e-1a81-4e2d-9cad-3cfe94787691" style="margin: 0 auto;" width="400" /></td>
-</tr>
-</table>
-</p>
-
-
 ## Roadmap
 
-- [x] Shorter URLs
-- [x] My Combos page
-- [ ] Support all characters
+[See the issues](https://github.com/techygrrrl/sf6-combo-buildrrr/issues) for what's planned.
