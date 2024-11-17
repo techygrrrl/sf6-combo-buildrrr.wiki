@@ -16,7 +16,6 @@ If you're logged in:
 
 **Note**: I'm using the free plan for a database provider which occasionally archives my database. So far no data loss has occurred but it's possible if you sign up and save your combos, that the database could get deleted by the hosting provider. If you're worried about that, save the really long links in a Google Doc as well.
 
-![image](https://github.com/user-attachments/assets/555ec7cf-7ad7-453a-a169-b30e31ada268)
 
 
 ## Usage
@@ -35,6 +34,7 @@ If you're logged in:
 
 <img width="1516" alt="image" src="https://github.com/user-attachments/assets/ac83e431-7f9a-4331-93fd-e0120a8d7b0c">
 
+![image](https://github.com/user-attachments/assets/7e18e473-5aba-4a81-aa31-97831fcc7a17)
 
 
 ### Mobile screenshots
